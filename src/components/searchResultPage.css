@@ -1,0 +1,118 @@
+/* src/components/searchResultPage.css */
+.section {
+    padding: 40px 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.popular-items {
+    padding: 20px 0;
+}
+
+.single-popular-items {
+    border: 1px solid #eee;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.single-popular-items:hover {
+    transform: translateY(-5px);
+}
+
+.popular-img {
+    position: relative;
+    overflow: hidden;
+}
+
+.popular-img img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.img-cap {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.7);
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.single-popular-items:hover .img-cap {
+    opacity: 1;
+}
+
+.img-cap span {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.favorit-items {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.flaticon-heart::before {
+    content: '\2665';
+    /* Heart icon Unicode */
+    font-size: 20px;
+    color: #ff0000;
+}
+
+.popular-caption {
+    padding: 15px;
+    text-align: center;
+}
+
+.popular-caption h3 {
+    font-size: 18px;
+    margin: 10px 0;
+    color: #333;
+    cursor: pointer;
+}
+
+.popular-caption span {
+    font-size: 16px;
+    color: #e74c3c;
+}
+
+.skeleton {
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.pagination button {
+    padding: 8px 16px;
+    margin: 0 5px;
+    border: 1px solid #ddd;
+    background: #fff;
+    cursor: pointer;
+}
+
+.pagination button:disabled {
+    background: #f5f5f5;
+    cursor: not-allowed;
+}
